@@ -1,0 +1,5 @@
+1 - identifier et corriger les bogues de mise en page dans ce code :
+2 - Générez une bibliothèque de composants réutilisables en JavaScript pour les boutons, les cartes et les alertes. (par exemple, Card(title, price, features)).
+3 - Améliorer l'accessibilité de ce code 
+4 - Ajouter une version “plus responsive” (cartes adaptatives sur mobile avec balises <article> et grille CSS fluide) 
+5 - décaler un peu a droite l'alerte par rapport a la partie Plan Premium
